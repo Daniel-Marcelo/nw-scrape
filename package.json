@@ -13,6 +13,9 @@
   },
   "author": "",
   "license": "ISC",
+  "engines": {
+    "node": "26.x"
+  },
   "bugs": {
     "url": "https://github.com/Daniel-Marcelo/nw-scrape/issues"
   },
